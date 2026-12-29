@@ -18,7 +18,7 @@ In the game, players sprint through virtual broccoli, cultivate varieties, and a
 
 Describe only information the game or its service providers actually process. Verify the following against the build and SDK configuration before release:
 
-- **XR inputs and spatial features:** The game uses hand and controller interactions for spatial play. Specify whether the game accesses or processes hand poses, controller movement, room/scene data, spatial anchors, or other headset-provided data; whether processing stays on the device; and whether anything is transmitted or stored: **[DETAILS, INCLUDING “NOT ACCESSed” WHERE VERIFIED]**. Do not imply that camera imagery is collected unless that is actually true.
+- **XR inputs and spatial features:** The game uses hand and controller interactions for spatial play. Specify whether the game accesses or processes hand poses, controller movement, room/scene data, spatial anchors, or other headset-provided data; whether processing stays on the device; and whether anything is transmitted or stored: **[DETAILS, INCLUDING “NOT ACCESSED” WHERE VERIFIED]**. Do not imply that camera imagery is collected unless that is actually true.
 - **Gameplay and saved settings:** Specify whether cultivated varieties, simulation settings, progress, or other gameplay state are saved, and where: **[DETAILS]**.
 - **Device and diagnostics:** Identify crash reports, performance data, device identifiers, or other telemetry collected, if any, and the providers receiving it: **[DETAILS OR “NONE” AFTER VERIFICATION]**.
 - **Information you provide:** Identify support messages, account details, or other information players submit, if any: **[DETAILS OR “NONE” AFTER VERIFICATION]**.
