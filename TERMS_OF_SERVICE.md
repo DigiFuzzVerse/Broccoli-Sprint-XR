@@ -2,19 +2,21 @@
 
 **Effective date:** [DATE]
 
-These terms govern your use of Broccoli Sprint XR (the “Game”) and any online features we operate. Complete all bracketed fields and have the terms reviewed for the places where the Game will be offered before publishing. This document is a starting point, not legal advice.
+These terms govern your use of Broccoli Sprint XR (the “Game”) and any online features we operate. Complete bracketed fields and have these terms reviewed for the places where the Game will be offered before publication. This is a starting point, not legal advice.
 
 ## 1. Who provides the Game
 
-The Game is provided by **[LEGAL NAME OF DEVELOPER OR PUBLISHER]** (“we,” “us,” or “our”). Contact us at **[SUPPORT EMAIL OR POSTAL ADDRESS]**. These terms apply together with any applicable platform-store terms; if you obtained the Game through a platform, that platform’s terms also govern your use of its services.
+Broccoli Sprint XR is developed by **Digi Fuzz Verse**, based in Food Valley, Wageningen, the Netherlands. The Game is provided by **[LEGAL NAME OF DEVELOPER OR PUBLISHER]** (“we,” “us,” or “our”). Contact us at **[SUPPORT EMAIL OR POSTAL ADDRESS]**. The Game is designed for **[CONFIRM SUPPORTED META QUEST DEVICES]** and distributed through the Meta Store. Meta's platform terms also apply to your use of Meta's services.
 
 ## 2. Accepting these terms and eligibility
 
-By installing, accessing, or using the Game, you agree to these terms. If you do not agree, do not use the Game. You must be at least **[MINIMUM AGE]** or meet the minimum age and parental-consent requirements applicable where you live. If you are not legally able to agree to these terms, your parent or legal guardian must do so for you and supervise your use.
+By installing, accessing, or using the Game, you agree to these terms. If you do not agree, do not use the Game. You must meet the minimum age and parental-consent requirements applicable where you live and those set by the platform. Specify any higher game-specific age requirement here: **[AGE REQUIREMENT OR “NONE” AFTER REVIEW]**. If you are not legally able to agree to these terms, your parent or legal guardian must do so for you and supervise your use.
 
-## 3. License to use the Game
+## 3. About the Game and license
 
-As long as you comply with these terms, we grant you a personal, limited, non-exclusive, non-transferable, and revocable license to use the Game for your own **[personal/non-commercial or other intended]** use on a supported device, subject to the platform’s rules. We and our licensors retain all rights in the Game except for this limited license.
+Broccoli Sprint XR is a fast-paced mixed-reality greenhouse sprint simulation. It lets you move through virtual broccoli, cultivate varieties, and adjust simulated temperature, humidity, soil moisture, and light using natural hand and controller interactions. These are in-game simulation values, not a promise that the Game measures or controls real-world greenhouse conditions.
+
+As long as you comply with these terms, we grant you a personal, limited, non-exclusive, non-transferable, and revocable license to use the Game for your own **[PERSONAL/NON-COMMERCIAL OR OTHER INTENDED]** use on a supported device, subject to the platform's rules. We and our licensors retain all rights in the Game except for this limited license.
 
 You may not, except where applicable law does not allow this restriction: copy, modify, distribute, sell, lease, or publicly display the Game; reverse engineer or attempt to extract its source code; bypass security or access controls; or use the Game unlawfully or to interfere with other users or our services.
 
@@ -24,15 +26,15 @@ You are responsible for content you submit through the Game, if any. Do not subm
 
 ## 5. Purchases and platform services
 
-**[State whether the Game includes paid content, subscriptions, virtual items, or no in-game purchases.]** Purchases made through a platform are subject to that platform’s payment, refund, and cancellation terms. Explain whether purchased digital content is consumable, transferable, or subject to availability: **[details]**. Do not promise refunds beyond applicable law and platform rules.
+**[State whether the Game includes paid content, subscriptions, virtual items, or no in-game purchases.]** Purchases made through Meta are subject to Meta's payment, refund, and cancellation terms. Explain whether purchased digital content is consumable, transferable, or subject to availability: **[DETAILS]**. Do not promise refunds beyond applicable law and platform rules.
 
-## 6. XR and physical safety
+## 6. Mixed-reality safety
 
-The Game may involve movement and interaction in a physical space. Before playing, follow your device manufacturer’s safety guidance, use the Game only in a clear and safe area, remain aware of people and objects around you, and stop if you feel discomfort, dizziness, nausea, or disorientation. Do not play while driving or where distraction could create a risk. Use any comfort, boundary, or guardian settings provided by your device. **[Add any game-specific warnings and supported-device restrictions.]**
+The Game places virtual content in or around your physical space and may invite movement. “Sprint” describes the simulation: **do not physically run while wearing the headset**. Before playing, follow your headset manufacturer's safety guidance, clear the play area of people, pets, furniture, and obstacles, set and respect the device's boundary/guardian, and remain aware of your surroundings. Move cautiously, use a seated or stationary mode if available, and stop immediately if you feel discomfort, dizziness, nausea, eye strain, or disorientation. Do not play while driving or where distraction could create a risk. **[Add any further game-specific warnings and supported-device restrictions.]**
 
 ## 7. Updates and availability
 
-We may update, change, suspend, or discontinue parts of the Game or its online features. We will provide notice where required by law. Some features may depend on internet access, a third-party platform, or services outside our control. **[Describe any support period, if applicable.]**
+We may update, change, suspend, or discontinue parts of the Game or its online features. We will provide notice where required by law. Some features may depend on internet access, Meta, or services outside our control. **[Describe any support period, if applicable.]**
 
 ## 8. Intellectual property and feedback
 
@@ -60,4 +62,4 @@ We may update these terms and will post the revised version here with a new effe
 
 ## 14. Contact
 
-Questions about these terms? Contact **[LEGAL NAME OF DEVELOPER OR PUBLISHER]** at **[SUPPORT EMAIL OR POSTAL ADDRESS]**.
+Questions about these terms? Contact **Digi Fuzz Verse** at **[SUPPORT EMAIL OR POSTAL ADDRESS]**.

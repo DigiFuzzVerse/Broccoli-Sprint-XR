@@ -2,50 +2,51 @@
 
 **Effective date:** [DATE]
 
-This draft is a starting point for the Broccoli Sprint XR game. Complete every bracketed item and verify that the statements match the released game, platform settings, and service providers before publishing it. This document is not legal advice.
+This draft is tailored to the game description supplied by Digi Fuzz Verse. Before publication, complete every bracketed item and verify each statement against the released build, Meta Quest capabilities in use, and all service providers. This is a starting point, not legal advice.
 
 ## Who is responsible
 
-Broccoli Sprint XR is provided by **[LEGAL NAME OF DEVELOPER OR PUBLISHER]** ("we," "us," or "our"). For privacy questions or requests, contact **[PRIVACY EMAIL OR POSTAL ADDRESS]**.
+Broccoli Sprint XR is developed by **Digi Fuzz Verse**, based in Food Valley, Wageningen, the Netherlands. The legal entity responsible for the game is **[LEGAL NAME AND REGISTERED ADDRESS]** ("we," "us," or "our"). For privacy questions or requests, contact **[PRIVACY EMAIL OR POSTAL ADDRESS]**.
 
 ## What this policy covers
 
-This policy describes personal information processed in connection with Broccoli Sprint XR, including **[SUPPORTED PLATFORMS / STORES]** and any related online features that we operate. Platform providers may separately collect and process information under their own privacy policies.
+This policy covers Broccoli Sprint XR, a mixed-reality greenhouse sprint simulation for **[CONFIRM SUPPORTED META QUEST DEVICES]**, distributed through the Meta Store, and any online features we operate. Meta and other platform providers may separately collect and process information under their own privacy policies and platform settings.
+
+In the game, players sprint through virtual broccoli, cultivate varieties, and adjust simulated temperature, humidity, soil moisture, and light using spatial hand and controller interactions. These are described as in-game simulation features; this policy does not claim that the game reads real-world greenhouse or room-condition sensors.
 
 ## Information we process
 
-Describe only information the game or its service providers actually process. At launch, specify whether each of these applies:
+Describe only information the game or its service providers actually process. Verify the following against the build and SDK configuration before release:
 
-- **Information you provide:** [e.g., support messages, account details, or player-created content; state if none is collected].
-- **Gameplay, device, and diagnostic information:** [identify gameplay events, device or headset identifiers, crash reports, performance data, and other telemetry collected, if any].
-- **Platform information:** [identify information received from the platform, such as an account identifier or entitlement status, and the platform].
-- **Purchases:** [explain whether purchases are handled solely by the platform or whether we receive any related information].
-
-Do not include sensitive information unless the game needs it and you can explain the reason and safeguards.
+- **XR inputs and spatial features:** The game uses hand and controller interactions for spatial play. Specify whether the game accesses or processes hand poses, controller movement, room/scene data, spatial anchors, or other headset-provided data; whether processing stays on the device; and whether anything is transmitted or stored: **[DETAILS, INCLUDING “NOT ACCESSed” WHERE VERIFIED]**. Do not imply that camera imagery is collected unless that is actually true.
+- **Gameplay and saved settings:** Specify whether cultivated varieties, simulation settings, progress, or other gameplay state are saved, and where: **[DETAILS]**.
+- **Device and diagnostics:** Identify crash reports, performance data, device identifiers, or other telemetry collected, if any, and the providers receiving it: **[DETAILS OR “NONE” AFTER VERIFICATION]**.
+- **Information you provide:** Identify support messages, account details, or other information players submit, if any: **[DETAILS OR “NONE” AFTER VERIFICATION]**.
+- **Platform and purchases:** Identify information received from Meta, such as entitlement status or platform identifiers, and whether purchases are handled solely by Meta or any information is shared with us: **[DETAILS]**.
 
 ## How we use information
 
-We use information only for the purposes that apply to the game: **[list purposes, such as providing requested features, saving progress, support, security, debugging, analytics, or legal compliance]**. Identify any optional analytics or personalization and how players can control it: **[details or “not used”]**.
+We use information only for the purposes that apply to the game: **[e.g., running spatial interactions, saving progress, providing support, security, debugging, analytics, or legal compliance]**. Identify any optional analytics or personalization and how players can control it: **[DETAILS OR “NOT USED” AFTER VERIFICATION]**.
 
 ## When information is shared
 
-We disclose information to **[name or describe hosting, analytics, crash-reporting, support, or other service providers and their purposes]**, to platform providers as needed to operate the game, and when required by law or necessary to protect rights and safety. **[State whether information is shared for advertising, cross-context behavioral advertising, or sale under applicable law; describe choices or state “not applicable” only after verification.]**
+Identify hosting, analytics, crash-reporting, support, or other service providers and their purposes: **[PROVIDERS AND PURPOSES, OR “NONE” AFTER VERIFICATION]**. Information may also be processed by Meta as described in Meta's applicable privacy notices and settings, or disclosed when required by law or necessary to protect rights and safety. **[State whether information is shared for advertising, cross-context behavioral advertising, or sale under applicable law; describe choices or state “not applicable” only after verification.]**
 
 ## Retention and deletion
 
-We keep information for **[retention periods or criteria for each category]** and then delete or de-identify it, unless a longer period is required by law. To request deletion or ask about information associated with you, contact **[privacy contact]**. Explain any limits, such as records controlled by a platform: **[details]**.
+Specify what information is retained, whether it is stored on the headset or remotely, and the retention period or criteria: **[DETAILS]**. To request deletion or ask about information associated with you, contact **[PRIVACY CONTACT]**. Explain any limits, including information controlled by Meta: **[DETAILS]**.
 
 ## Your choices and privacy rights
 
-Depending on where you live, you may have rights to access, correct, delete, receive, or restrict certain information, or object to certain processing. Contact **[privacy contact]** to make a request. We may need to verify your request and will respond as required by applicable law. You may also have controls through **[platform privacy settings / in-game controls]**.
+Depending on where you live, you may have rights to access, correct, delete, receive, or restrict certain information, or object to certain processing. Contact **[PRIVACY CONTACT]** to make a request. We may need to verify your request and will respond as required by applicable law. You may also have controls through Meta privacy settings or in-game controls: **[DETAILS]**.
 
 ## Children
 
-The game is intended for **[age range / audience]**. State whether it is directed to children and the minimum age for use: **[details]**. If you believe a child provided information in a way that is not permitted, contact **[privacy contact]** so we can take appropriate action. Add any child-specific consent and data-handling practices required for the markets where the game is offered.
+The game is intended for **[AGE RANGE / AUDIENCE]**. State whether it is directed to children and the minimum age for use: **[DETAILS]**. If you believe a child provided information in a way that is not permitted, contact **[PRIVACY CONTACT]**. Add the child-specific consent and data-handling practices required in each market where the game is offered.
 
 ## Security and international processing
 
-We use **[brief description of reasonable security measures]** to protect information. No method of transmission or storage is completely secure. Information may be processed in **[countries/regions]** by us and our service providers, subject to applicable safeguards.
+Describe the security measures used to protect information: **[DETAILS]**. Information may be processed in **[COUNTRIES/REGIONS]** by us and our service providers, subject to applicable safeguards. No method of transmission or storage is completely secure.
 
 ## Changes to this policy
 
@@ -53,6 +54,6 @@ We may update this policy as the game or applicable requirements change. We will
 
 ## Contact
 
-**[LEGAL NAME OF DEVELOPER OR PUBLISHER]**  
-**[POSTAL ADDRESS, IF REQUIRED]**  
+**Digi Fuzz Verse**  
+**[LEGAL NAME AND POSTAL ADDRESS]**  
 **[PRIVACY EMAIL]**
