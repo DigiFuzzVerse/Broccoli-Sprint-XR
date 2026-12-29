@@ -1,59 +1,63 @@
-# Broccoli Sprint XR Privacy Policy
+# Broccoli Sprint XR — Privacy Policy
 
-**Effective date:** [DATE]
+**Effective date: [SET BEFORE PUBLICATION]**
 
-This draft is tailored to the game description supplied by Digi Fuzz Verse. Before publication, complete every bracketed item and verify each statement against the released build, Meta Quest capabilities in use, and all service providers. This is a starting point, not legal advice.
+This Privacy Policy explains how **DigiFuzzVerse** (“we,” “us,” or “our”) handles information in connection with **Broccoli Sprint XR** (the “App”) on supported Meta Quest devices. It follows the format used for our MycoSprint XR policy. The games' data practices may differ, so this policy must be checked against Broccoli Sprint XR's current build, SDKs, platform settings, and actual data flows. Meta and other platform providers may separately process information under their own privacy notices.
 
-## Who is responsible
+## 1. Information processed by the App
 
-Broccoli Sprint XR is developed by **Digi Fuzz Verse**, based in Food Valley, Wageningen, the Netherlands. The legal entity responsible for the game is **[LEGAL NAME AND REGISTERED ADDRESS]** ("we," "us," or "our"). For privacy questions or requests, contact **[PRIVACY EMAIL OR POSTAL ADDRESS]**.
+Broccoli Sprint XR is a mixed-reality greenhouse sprint simulation. Players move through virtual broccoli, cultivate varieties, and adjust simulated temperature, humidity, soil moisture, and light using hand and controller interactions. These are in-game simulation values; this description does not mean the App measures real-world greenhouse conditions.
 
-## What this policy covers
+Confirm the App's actual implementation and describe only data it processes:
 
-This policy covers Broccoli Sprint XR, a mixed-reality greenhouse sprint simulation for **[CONFIRM SUPPORTED META QUEST DEVICES]**, distributed through the Meta Store, and any online features we operate. Meta and other platform providers may separately collect and process information under their own privacy policies and platform settings.
+- **XR input and spatial features:** The App uses hand and controller interactions for gameplay. Specify whether hand/controller pose or movement, spatial mapping, room or surface data, anchors, or passthrough-related data are accessed; whether processing is local or transmitted; and whether anything is stored: **[VERIFIED DETAILS]**. Do not claim that camera images, biometric identifiers, face/eye tracking, voice, or room data are collected or not collected without checking the build and platform APIs.
+- **Gameplay and preferences:** Specify whether cultivated varieties, greenhouse simulation settings, scores, progress, or preferences are saved, and whether storage is local or remote: **[VERIFIED DETAILS]**.
+- **Diagnostics and device data:** Identify crash reports, performance data, device identifiers, or analytics collected, and any SDK/service provider involved: **[VERIFIED DETAILS, INCLUDING “NONE” ONLY IF CONFIRMED]**.
+- **Information players provide:** Identify support messages, account details, or other information submitted to us, if any: **[VERIFIED DETAILS]**.
+- **Meta platform information and purchases:** Identify any information received from Meta, such as entitlement status, and whether any purchase information is received by us: **[VERIFIED DETAILS]**.
 
-In the game, players sprint through virtual broccoli, cultivate varieties, and adjust simulated temperature, humidity, soil moisture, and light using spatial hand and controller interactions. These are described as in-game simulation features; this policy does not claim that the game reads real-world greenhouse or room-condition sensors.
+Meta platform services may independently process information under Meta's policies and settings.
 
-## Information we process
+## 2. How information is used
 
-Describe only information the game or its service providers actually process. Verify the following against the build and SDK configuration before release:
+We use information actually processed by the App to provide gameplay and spatial interactions, save game state or preferences if enabled, respond to support requests, maintain security, diagnose issues, or meet legal requirements, as applicable. Specify any analytics, marketing, profiling, or advertising use and player controls: **[VERIFIED DETAILS]**.
 
-- **XR inputs and spatial features:** The game uses hand and controller interactions for spatial play. Specify whether the game accesses or processes hand poses, controller movement, room/scene data, spatial anchors, or other headset-provided data; whether processing stays on the device; and whether anything is transmitted or stored: **[DETAILS, INCLUDING “NOT ACCESSED” WHERE VERIFIED]**. Do not imply that camera imagery is collected unless that is actually true.
-- **Gameplay and saved settings:** Specify whether cultivated varieties, simulation settings, progress, or other gameplay state are saved, and where: **[DETAILS]**.
-- **Device and diagnostics:** Identify crash reports, performance data, device identifiers, or other telemetry collected, if any, and the providers receiving it: **[DETAILS OR “NONE” AFTER VERIFICATION]**.
-- **Information you provide:** Identify support messages, account details, or other information players submit, if any: **[DETAILS OR “NONE” AFTER VERIFICATION]**.
-- **Platform and purchases:** Identify information received from Meta, such as entitlement status or platform identifiers, and whether purchases are handled solely by Meta or any information is shared with us: **[DETAILS]**.
+## 3. Sharing and third-party services
 
-## How we use information
+Identify any analytics, crash-reporting, hosting, support, or other providers and what information they receive: **[VERIFIED DETAILS, INCLUDING “NONE” ONLY IF CONFIRMED]**. State whether App-collected data is shared for advertising or with other third parties: **[VERIFIED DETAILS]**. Meta platform services operate separately and are governed by Meta's own terms and privacy notices.
 
-We use information only for the purposes that apply to the game: **[e.g., running spatial interactions, saving progress, providing support, security, debugging, analytics, or legal compliance]**. Identify any optional analytics or personalization and how players can control it: **[DETAILS OR “NOT USED” AFTER VERIFICATION]**.
+## 4. Cookies and similar technologies
 
-## When information is shared
+If the App or any related website/online feature uses cookies, analytics SDKs, or advertising technologies, describe them and applicable choices here: **[DETAILS OR “NOT USED” AFTER VERIFICATION]**.
 
-Identify hosting, analytics, crash-reporting, support, or other service providers and their purposes: **[PROVIDERS AND PURPOSES, OR “NONE” AFTER VERIFICATION]**. Information may also be processed by Meta as described in Meta's applicable privacy notices and settings, or disclosed when required by law or necessary to protect rights and safety. **[State whether information is shared for advertising, cross-context behavioral advertising, or sale under applicable law; describe choices or state “not applicable” only after verification.]**
+## 5. Retention and security
 
-## Retention and deletion
+Describe where each category of information is stored, the retention period or deletion criteria, and whether uninstalling the App removes locally stored data: **[VERIFIED DETAILS]**. Describe reasonable security measures: **[DETAILS]**. We do not control information retained independently by Meta.
 
-Specify what information is retained, whether it is stored on the headset or remotely, and the retention period or criteria: **[DETAILS]**. To request deletion or ask about information associated with you, contact **[PRIVACY CONTACT]**. Explain any limits, including information controlled by Meta: **[DETAILS]**.
+## 6. Children
 
-## Your choices and privacy rights
+Use of the App is subject to Meta's age requirements and applicable law. State the intended audience and whether the App is directed to children: **[DETAILS]**. Add any child-specific collection, consent, and deletion practices required where the App is offered.
 
-Depending on where you live, you may have rights to access, correct, delete, receive, or restrict certain information, or object to certain processing. Contact **[PRIVACY CONTACT]** to make a request. We may need to verify your request and will respond as required by applicable law. You may also have controls through Meta privacy settings or in-game controls: **[DETAILS]**.
+## 7. Your rights and choices
 
-## Children
+Depending on where you live and whether we process personal information about you, you may have rights to request access, correction, deletion, restriction, or a copy of that information, or to object to certain processing. You may also have the right to complain to a data-protection authority. These rights are subject to applicable law and exceptions. Contact us below to make a request. Use Meta's account and privacy controls for information Meta processes independently.
 
-The game is intended for **[AGE RANGE / AUDIENCE]**. State whether it is directed to children and the minimum age for use: **[DETAILS]**. If you believe a child provided information in a way that is not permitted, contact **[PRIVACY CONTACT]**. Add the child-specific consent and data-handling practices required in each market where the game is offered.
+## 8. International processing
 
-## Security and international processing
+Describe where we and our service providers process information and any safeguards for international transfers: **[VERIFIED DETAILS]**. Meta platform services operate separately and may process information under their own policies, including in other countries.
 
-Describe the security measures used to protect information: **[DETAILS]**. Information may be processed in **[COUNTRIES/REGIONS]** by us and our service providers, subject to applicable safeguards. No method of transmission or storage is completely secure.
+## 9. Changes to this Policy
 
-## Changes to this policy
+We may revise this Policy to reflect changes to the App, our practices, or legal requirements. We will post the revised version with an updated effective date and provide any additional notice required by law.
 
-We may update this policy as the game or applicable requirements change. We will post the revised version here and update the effective date. If a change requires additional notice or consent, we will provide it as required by law.
+## 10. Contact and privacy requests
 
-## Contact
+For privacy questions or requests, contact:
 
-**Digi Fuzz Verse**  
-**[LEGAL NAME AND POSTAL ADDRESS]**  
-**[PRIVACY EMAIL]**
+**DigiFuzzVerse**  
+Email: [digifuzzverse@gmail.com](mailto:digifuzzverse@gmail.com)  
+Website: [https://digifuzzverse.nl](https://digifuzzverse.nl)
+
+---
+
+This Policy is a general draft, not legal advice. Verify it against the current App build and actual data flows before publishing or relying on it.

@@ -1,65 +1,72 @@
-# Broccoli Sprint XR Terms of Service
+# Broccoli Sprint XR — Terms of Service
 
-**Effective date:** [DATE]
+**Effective date: [SET BEFORE PUBLICATION]**
 
-These terms govern your use of Broccoli Sprint XR (the “Game”) and any online features we operate. Complete bracketed fields and have these terms reviewed for the places where the Game will be offered before publication. This is a starting point, not legal advice.
+These Terms of Service (the “Terms”) apply to your access to and use of **Broccoli Sprint XR** (the “App”), published by **DigiFuzzVerse** (“we,” “us,” or “our”). By installing or using the App, you agree to these Terms. If you do not agree, do not use the App.
 
-## 1. Who provides the Game
+The platform through which you access the App may impose additional terms and safety requirements. Those terms also apply to your platform use.
 
-Broccoli Sprint XR is developed by **Digi Fuzz Verse**, based in Food Valley, Wageningen, the Netherlands. The Game is provided by **[LEGAL NAME OF DEVELOPER OR PUBLISHER]** (“we,” “us,” or “our”). Contact us at **[SUPPORT EMAIL OR POSTAL ADDRESS]**. The Game is designed for **[CONFIRM SUPPORTED META QUEST DEVICES]** and distributed through the Meta Store. Meta's platform terms also apply to your use of Meta's services.
+## 1. Permission to use the App
 
-## 2. Accepting these terms and eligibility
+Subject to these Terms and applicable platform rules, we grant you a personal, non-exclusive, non-transferable, revocable license to install and use the App on a supported Meta Quest device you own or control, for personal, non-commercial use.
 
-By installing, accessing, or using the Game, you agree to these terms. If you do not agree, do not use the Game. You must meet the minimum age and parental-consent requirements applicable where you live and those set by the platform. Specify any higher game-specific age requirement here: **[AGE REQUIREMENT OR “NONE” AFTER REVIEW]**. If you are not legally able to agree to these terms, your parent or legal guardian must do so for you and supervise your use.
+You must not, except where applicable law does not allow us to restrict it:
+- copy, modify, distribute, sell, or commercially exploit the App without our permission;
+- reverse engineer or decompile the App;
+- circumvent security or access controls;
+- use cheats, automation, or unauthorized modifications; or
+- interfere with the App or use it in violation of law, platform rules, or another person's rights.
 
-## 3. About the Game and license
+## 2. Safe use and player responsibilities
 
-Broccoli Sprint XR is a fast-paced mixed-reality greenhouse sprint simulation. It lets you move through virtual broccoli, cultivate varieties, and adjust simulated temperature, humidity, soil moisture, and light using natural hand and controller interactions. These are in-game simulation values, not a promise that the Game measures or controls real-world greenhouse conditions.
+Broccoli Sprint XR is a mixed-reality greenhouse sprint simulation. “Sprint” describes the virtual gameplay: **do not physically run while wearing the headset**. Follow Meta's and your headset manufacturer's safety guidance. Ensure you have enough clear space, set and respect the device boundary/guardian, remain aware of people and objects around you, and move cautiously. Stop playing if you experience discomfort, dizziness, nausea, eye strain, or fatigue. Do not play while driving or where distraction could create a risk. Use a seated or stationary mode if available.
 
-As long as you comply with these terms, we grant you a personal, limited, non-exclusive, non-transferable, and revocable license to use the Game for your own **[PERSONAL/NON-COMMERCIAL OR OTHER INTENDED]** use on a supported device, subject to the platform's rules. We and our licensors retain all rights in the Game except for this limited license.
+The App lets you cultivate virtual broccoli varieties and adjust simulated temperature, humidity, soil moisture, and light. These are game mechanics, not real-world greenhouse measurements or controls.
 
-You may not, except where applicable law does not allow this restriction: copy, modify, distribute, sell, lease, or publicly display the Game; reverse engineer or attempt to extract its source code; bypass security or access controls; or use the Game unlawfully or to interfere with other users or our services.
+## 3. Privacy
 
-## 4. Player conduct and content
+Our [Privacy Policy](PRIVACY_POLICY.md) explains the App's information practices. Meta may separately process information under its own policies. Please review both.
 
-You are responsible for content you submit through the Game, if any. Do not submit unlawful, infringing, abusive, or harmful content, or use online features to harass, deceive, or disrupt others. **[Describe moderation, reporting, and any license needed to host player-submitted content; remove this section if the Game has no such features.]**
+## 4. Purchases and platform services
 
-## 5. Purchases and platform services
+Any purchase of the App or optional digital content through the Meta Store is subject to Meta's payment, refund, and cancellation terms. **[If the App offers in-app purchases, subscriptions, or virtual items, describe them here; otherwise remove this sentence.]**
 
-**[State whether the Game includes paid content, subscriptions, virtual items, or no in-game purchases.]** Purchases made through Meta are subject to Meta's payment, refund, and cancellation terms. Explain whether purchased digital content is consumable, transferable, or subject to availability: **[DETAILS]**. Do not promise refunds beyond applicable law and platform rules.
+## 5. Updates and availability
 
-## 6. Mixed-reality safety
+We may update the App to maintain, improve, or change its features, address issues, or meet platform requirements. We do not guarantee that the App or any feature will always be available, uninterrupted, or compatible with every device or configuration. We may suspend or discontinue the App, in whole or in part, where reasonably necessary for operational, security, legal, or platform reasons.
 
-The Game places virtual content in or around your physical space and may invite movement. “Sprint” describes the simulation: **do not physically run while wearing the headset**. Before playing, follow your headset manufacturer's safety guidance, clear the play area of people, pets, furniture, and obstacles, set and respect the device's boundary/guardian, and remain aware of your surroundings. Move cautiously, use a seated or stationary mode if available, and stop immediately if you feel discomfort, dizziness, nausea, eye strain, or disorientation. Do not play while driving or where distraction could create a risk. **[Add any further game-specific warnings and supported-device restrictions.]**
+## 6. Ownership
 
-## 7. Updates and availability
+The App and its original content—including its software, graphics, interface, gameplay systems, and branding—are owned by us or our licensors and are protected by applicable laws. These Terms do not transfer ownership to you. You may not use our intellectual property without permission, except as allowed by law.
 
-We may update, change, suspend, or discontinue parts of the Game or its online features. We will provide notice where required by law. Some features may depend on internet access, Meta, or services outside our control. **[Describe any support period, if applicable.]**
+## 7. Ending access
 
-## 8. Intellectual property and feedback
+You may stop using the App at any time by uninstalling it. We may suspend or terminate access if we reasonably believe you have violated these Terms, or if required by law or the platform. Uninstalling may remove data stored locally by the App, but may not delete information retained by Meta or another provider; see the Privacy Policy for details.
 
-The Game and its related names, artwork, software, and other materials are owned by us or our licensors and are protected by applicable laws. If you send us suggestions, you grant us permission to use them without payment or obligation, unless applicable law says otherwise.
+## 8. Disclaimers
 
-## 9. Disclaimer
+To the extent permitted by law, the App is provided “as is” and “as available.” We do not promise uninterrupted operation, compatibility with every device, or error-free performance. Nothing in these Terms excludes warranties or rights that applicable law does not allow us to exclude.
 
-To the maximum extent permitted by law, the Game is provided “as is” and “as available,” without warranties not expressly required by law. Nothing in these terms limits a consumer right or warranty that cannot legally be excluded.
+## 9. Liability
 
-## 10. Limits on liability
+Nothing in these Terms limits liability where such a limitation is prohibited by law. To the extent permitted by law, we are not liable for indirect or consequential loss arising from your use of, or inability to use, the App. This does not limit liability that cannot legally be limited.
 
-To the maximum extent permitted by law, **[LEGAL NAME OF DEVELOPER OR PUBLISHER]** and its affiliates, licensors, and service providers will not be liable for indirect, incidental, special, consequential, or punitive damages, or loss of data, profits, or goodwill, arising from use of the Game. Our total liability for claims relating to the Game will not exceed **[AMOUNT OR APPROPRIATE LIMIT]**. These limits do not apply where prohibited by law, including liability that cannot legally be limited.
+## 10. Applicable law
 
-## 11. Suspension and termination
+Mandatory consumer protections in your country of residence continue to apply. Where permitted by law, these Terms are governed by the laws of the Netherlands. Courts with jurisdiction under applicable law will resolve disputes.
 
-You may stop using the Game at any time. We may suspend or terminate access if reasonably necessary to address a breach of these terms, protect users or the Game, or comply with law. **[Describe how a player can appeal or contact support, if applicable.]** Provisions that by their nature should continue after termination will survive.
+## 11. Changes to these Terms
 
-## 12. Governing law and disputes
+We may revise these Terms to reflect changes to the App, our practices, or legal requirements. We will post the revised version with an updated effective date. If required, we will provide additional notice. Continued use after revised Terms take effect means you accept them; if you do not agree, stop using the App.
 
-These terms are governed by the laws of **[JURISDICTION]**, excluding conflict-of-law rules, except where consumer-protection laws require otherwise. Courts located in **[VENUE]** will have jurisdiction, subject to any mandatory rights you have to bring a claim elsewhere. **[Have local counsel review any arbitration, class-action waiver, or other dispute-resolution language before adding it.]**
+## 12. Contact
 
-## 13. Changes to these terms
+For questions about these Terms, contact:
 
-We may update these terms and will post the revised version here with a new effective date. If a change materially affects your rights, we will provide notice or obtain consent where required. Continued use after an update takes effect means you accept the updated terms to the extent allowed by law.
+**DigiFuzzVerse**  
+Email: [digifuzzverse@gmail.com](mailto:digifuzzverse@gmail.com)  
+Website: [https://digifuzzverse.nl](https://digifuzzverse.nl)
 
-## 14. Contact
+---
 
-Questions about these terms? Contact **Digi Fuzz Verse** at **[SUPPORT EMAIL OR POSTAL ADDRESS]**.
+These Terms are a general draft, not legal advice. Check them against the App's actual features and applicable laws before relying on or publishing them.
