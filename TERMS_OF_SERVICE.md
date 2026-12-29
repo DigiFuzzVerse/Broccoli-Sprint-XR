@@ -1,6 +1,6 @@
 # Broccoli Sprint XR — Terms of Service
 
-**Effective date: [SET BEFORE PUBLICATION]**
+**Effective date: December 29, 2026**
 
 These Terms of Service (the “Terms”) apply to your access to and use of **Broccoli Sprint XR** (the “App”), published by **DigiFuzzVerse** (“we,” “us,” or “our”). By installing or using the App, you agree to these Terms. If you do not agree, do not use the App.
 

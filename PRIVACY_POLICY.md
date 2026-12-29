@@ -1,6 +1,6 @@
 # Broccoli Sprint XR — Privacy Policy
 
-**Effective date: [SET BEFORE PUBLICATION]**
+**Effective date: December 29, 2026**
 
 This Privacy Policy explains how **DigiFuzzVerse** (“we,” “us,” or “our”) handles information in connection with **Broccoli Sprint XR** (the “App”) on supported Meta Quest devices. It follows the format used for our MycoSprint XR policy. The games' data practices may differ, so this policy must be checked against Broccoli Sprint XR's current build, SDKs, platform settings, and actual data flows. Meta and other platform providers may separately process information under their own privacy notices.
 
